@@ -1,7 +1,10 @@
-"""Write a deterministic one-line programmer joke."""
+"""Write a deterministic one-line programmer joke.
+The written text must be 1 to 140 characters of UTF-8, not only whitespace.
+"""
 
 from pathlib import Path
 
+# Keep the joke as a single constant so the output is deterministic.
 JOKE = "I estimated the ticket at two hours. That was three sprints ago."
 
 
